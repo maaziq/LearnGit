@@ -1,1 +1,3 @@
 # LearnGit
+this repository is only for learning purpose!!
+there is no project in this repo....
